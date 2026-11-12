@@ -1,11 +1,12 @@
 ## Hi, I'm Ethan! 🍄 ᯓ★
 
 
-I'm a Software Engineer Major at UC Irvine!
+I study Software Engineering & Health Informatics at UC Irvine!
 
 **Currently, I'm:**<br>
 ಄ 🐜 Leading a team to build [ZotMeet](https://zotmeet.com/) to help UCI students time sync and book study rooms<br>
 ಄ 🌆 Developing software to drive fundraising, awareness, and corporate outreach for [ICS Student Council](https://studentcouncil.ics.uci.edu/)<br>
+಄ 🏙️ Building a management system for the Los Angeles Department of Transportation under [Hack for LA](https://www.hackforla.org/#)
 
 **Some projects I built (and actually use):**<br>
 ಄ [Fretly](https://github.com/ethancha0/learn-guitar) to gamify the learning process for my first instrument (bass guitar)<br>
