@@ -9,7 +9,7 @@ I study Software Engineering & Health Informatics at UC Irvine!
 ಄ 🏙️ Building a management system for the Los Angeles Department of Transportation under [Hack for LA](https://www.hackforla.org/#)
 
 **Some projects I built (and actually use):**<br>
-಄ [Fretly](https://github.com/ethancha0/learn-guitar) to gamify the learning process for my first instrument (bass guitar)<br>
+಄ [Fretly](https://github.com/ethancha0/learn-guitar) to transcribe video & audio files into guitar tabs<br>
 ಄ [Cadence](https://github.com/ethancha0/cadence) to plan my work sessions
 
 ---
